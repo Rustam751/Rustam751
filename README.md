@@ -14,12 +14,15 @@ M.S. in Artificial Intelligence & Data Science, San Francisco State University, 
 ## Projects
 
 **[RAG Document Assistant](https://github.com/Rustam751/rag-document-assistant)** · [demo page](https://rag.mukhtarov.dev)
+
 Answers questions about PDFs with a citation for every claim (file, page, quote) and abstains when the documents lack the answer. On a 20-question benchmark: 0.87 retrieval hit rate and 100% abstention on unanswerable questions. FastAPI, ChromaDB, Claude, 29 offline tests, CI, Docker Compose.
 
 **[Medical Image Classifier API](https://github.com/Rustam751/medical-image-classifier)** · [demo page](https://classifier.mukhtarov.dev)
+
 A FastAPI and PyTorch service that returns a predicted class, the full probability breakdown and a Grad-CAM explanation for an uploaded scan. 94.1% accuracy and 0.94 macro-F1 on a reproducible synthetic 3-class benchmark. Not for clinical use. Docker, 20 tests, CI.
 
 **[Job Search Agent](https://github.com/Rustam751/job-search-agent)** · [demo page](https://jobs.mukhtarov.dev)
+
 A pipeline of Python and Claude Code workflows that finds ML roles and drafts tailored résumés, cover letters and form answers. A deterministic guard rejects any number, skill or date the master résumé does not contain, and nothing is submitted without a recorded human approval.
 
 ## Open source
