@@ -34,11 +34,11 @@ A pipeline of Python and Claude Code workflows that finds ML roles and drafts ta
 
 [All 126 merged pull requests](https://github.com/search?q=author%3ARustam751+is%3Apr+is%3Amerged+-user%3ARustam751&type=pullrequests), since November 2026.
 
-## Earlier team work
+## Earlier work
 
 - **[DroneX](https://github.com/keremtatlici/dronehunter_teknofest2023):** led the AI and software team for UAV object detection (YOLO v4 Tiny, DroneKit, Gazebo). 1st place at the International UAV Competition.
 - **[Alzheimer's PET classification](https://github.com/Abdoul1996/Alzheimer_Classification):** fine-tuned VGG16, InceptionV3 and ResNet50 on PET scans, up to 95% accuracy.
-- **[DriveShare](https://github.com/Rustam751/driveshare-app):** front end of the website for a four-person HCI course project on driveway parking (Next.js, TypeScript, Tailwind). [Project site](https://driveshare.mukhtarov.dev)
+- **[DriveShare](https://github.com/Rustam751/driveshare-app):** designed and built the website for a peer-to-peer driveway parking concept from an HCI course. It presents the idea, the user research and the prototypes (Next.js, TypeScript, Tailwind). [Project site](https://driveshare.mukhtarov.dev)
 
 ## Skills
 
