@@ -1,6 +1,6 @@
 # Rustam (Russ) Mukhtarov
 
-ML engineer in San Francisco. I work on 3D medical imaging and on LLM systems that have to show where an answer came from.
+ML/AI Engineer in San Francisco. I work on 3D medical imaging (PyTorch, MONAI) and on LLM systems (RAG, agents) that have to show where an answer came from. Home Assistant core contributor.
 
 M.S. in Artificial Intelligence & Data Science, San Francisco State University, expected May 2027.
 
@@ -42,6 +42,4 @@ A pipeline of Python and Claude Code workflows that finds ML roles and drafts ta
 
 ## Skills
 
-- **ML:** PyTorch, MONAI, scikit-learn, OpenCV, YOLO, TensorFlow
-- **LLM:** Claude API, Ollama, RAG, ChromaDB, structured outputs, LLM evaluation, agents
-- **Engineering:** Python, FastAPI, Docker, GitHub Actions, pytest, SQL, SQLite, Linux, Slurm, TypeScript, Next.js
+PyTorch, MONAI, Claude API, RAG, LLM agents and evaluation, Python, FastAPI, Docker, GitHub Actions, SQL, Linux, Slurm
